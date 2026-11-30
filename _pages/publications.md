@@ -19,7 +19,7 @@ Submitted articles
 
 - D. Le\*, N. Bariletto\*, A. Rinaldo, and N. Ho (2026). "Partial Differential Equation Barriers to Identifiability in Infinite Mixture Models." *arXiv preprint arXiv:2608.08597*. [[link]](https://arxiv.org/abs/2608.08597)
 
-- N. Bariletto and S. G. Walker (2026). "On the Geometry of Weak Convergence Without Total Variation Convergence." *arXiv preprint 	arXiv:2608.03290*. [[link]](https://arxiv.org/abs/2608.03290)
+- N. Bariletto and S. G. Walker (2026). "On the Geometry of Weak Convergence Without Total Variation Convergence." *arXiv preprint 	arXiv:2608.03290*. [[link]](https://arxiv.org/abs/2608.03290) — **Minor revision at Statistics & Probability Letters**
 
 - N. Bariletto\*, D. Le\*, A. Rinaldo, and N. Ho (2026). "Convergence Rates for Latent Mixing Measures in Infinite Homoscedastic Location-Scale Mixture Models." *arXiv preprint arXiv:2605.06845*. [[link]](https://arxiv.org/abs/2605.06845)
 
@@ -38,7 +38,7 @@ Submitted articles
 Published articles
 ------
 
-- N. Bariletto, N. Ho, and A. Rinaldo (forthcoming). "Conformalized Bayesian Inference, with Applications to Random Partition Models." *Bayesian Analysis*. [[link]](https://arxiv.org/abs/2511.05746)
+- N. Bariletto, N. Ho, and A. Rinaldo (2026). "Conformalized Bayesian Inference, with Applications to Random Partition Models." Forthcoming in *Bayesian Analysis*. [[link]](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Conformalized-Bayesian-Inference-with-Applications-to-Random-Partition-Models/10.1214/26-BA1632.full)
 
 - S. Cremaschi, N. Bariletto, and C. E. De Vries (2025). "Without Roots: The Political Consequences of Collective Economic Shocks." *American Political Science Review*, 119(4):1963–1982. [[link]](https://www.cambridge.org/core/journals/american-political-science-review/article/without-roots-the-political-consequences-of-collective-economic-shocks/1BA32999CD907689CA66A6CB06B8519B)
 
