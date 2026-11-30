@@ -57,18 +57,6 @@ Published articles
 
 
 
-
-
-Preprints
-------
-
-- N. Bariletto, K. Nguyen, and N. Ho (2024). "Data-Driven DRO and Economic Decision Theory: An Analytical Synthesis with Bayesian Nonparametric Advancements." *arXiv preprint arXiv:2405.13160*. [[link]](https://arxiv.org/abs/2405.13160)
-
-
-
-
-
-
 Book chapters
 ------
 
