@@ -38,7 +38,7 @@ Submitted articles
 Published articles
 ------
 
-- N. Bariletto, N. Ho, and A. Rinaldo (2026). "Conformalized Bayesian Inference, with Applications to Random Partition Models." Forthcoming in *Bayesian Analysis*. [[link]](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Conformalized-Bayesian-Inference-with-Applications-to-Random-Partition-Models/10.1214/26-BA1632.full)
+- N. Bariletto, N. Ho, and A. Rinaldo (2026). "Conformalized Bayesian Inference, with Applications to Random Partition Models." *Bayesian Analysis (forthcoming)*. [[link]](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Conformalized-Bayesian-Inference-with-Applications-to-Random-Partition-Models/10.1214/26-BA1632.full)
 
 - S. Cremaschi, N. Bariletto, and C. E. De Vries (2025). "Without Roots: The Political Consequences of Collective Economic Shocks." *American Political Science Review*, 119(4):1963–1982. [[link]](https://www.cambridge.org/core/journals/american-political-science-review/article/without-roots-the-political-consequences-of-collective-economic-shocks/1BA32999CD907689CA66A6CB06B8519B)
 
