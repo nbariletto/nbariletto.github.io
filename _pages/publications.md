@@ -36,7 +36,7 @@ Published articles
 
 - N. Bariletto and S. G. Walker (2026). "Weak without total variation convergence of distributions on $ℝ^d$." *Statistics & Probability Letters (forthcoming)*. [[arXiv]](https://arxiv.org/abs/2608.03290)
 
-- N. Bariletto and S. G. Walker (2025). "On a Necessary Condition for Posterior Inconsistency." *Journal of Nonparametric Statistics (forthcoming)*. [[arxiv]](https://arxiv.org/abs/2510.18126)
+- N. Bariletto and S. G. Walker (2026). "On a Necessary Condition for Posterior Inconsistency." *Journal of Nonparametric Statistics (forthcoming)*. [[arxiv]](https://arxiv.org/abs/2510.18126)
 
 - N. Bariletto, N. Ho, and A. Rinaldo (2026). "Conformalized Bayesian Inference, with Applications to Random Partition Models." *Bayesian Analysis (forthcoming)*. [[journal]](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Conformalized-Bayesian-Inference-with-Applications-to-Random-Partition-Models/10.1214/26-BA1632.full) [[arxiv]](https://arxiv.org/abs/2511.05746) [[software]](https://github.com/nbariletto/cbi_partitions_repo) [[tutorial]](https://nbariletto.github.io/cbi_partitions_repo/)
 
