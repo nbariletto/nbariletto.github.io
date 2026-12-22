@@ -9,7 +9,7 @@ author_profile: true
 
 - BayesComp 2027, May 2027 (upcoming), College Station, USA — invited talk
   
-- Seminar at LUISS University's Department of AI, Data and Decision Sciences, December 2026 (upcoming), Rome, Italy — invited talk
+- Seminar at LUISS University's Department of AI, Data and Decision Sciences, December 2026, Rome, Italy — invited talk
   
 - UT Austin's Dept. of Mathematics Junior Probability Seminar, October 2026, Austin, USA — board talk
 
