@@ -34,7 +34,7 @@ Submitted articles
 Published articles
 ------
 
-- N. Bariletto and S. G. Walker (2027). "Weak without Total Variation Convergence of Distributions on $ℝ^d$." *Statistics & Probability Letters*, 243:111065. [[journal]](https://www.sciencedirect.com/science/article/abs/pii/S0167715226004293) [[arXiv]](https://arxiv.org/abs/2608.03290)
+- N. Bariletto and S. G. Walker (2027). "Weak without total variation convergence of distributions on $ℝ^d$." *Statistics & Probability Letters*, 243:111065. [[journal]](https://www.sciencedirect.com/science/article/abs/pii/S0167715226004293) [[arXiv]](https://arxiv.org/abs/2608.03290)
 
 - N. Bariletto and S. G. Walker (2026). "On a Necessary Condition for Posterior Inconsistency." *Journal of Nonparametric Statistics (forthcoming)*. [[journal]](https://www.sciencedirect.com/science/article/abs/pii/S0167715226004293) [[arxiv]](https://arxiv.org/abs/2510.18126)
 
